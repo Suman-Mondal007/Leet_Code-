@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0086-partition-list) |
@@ -99,5 +100,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0011-container-with-most-water) |
 | [0152-maximum-product-subarray](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0152-maximum-product-subarray) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
