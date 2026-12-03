@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0097-interleaving-string](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0097-interleaving-string) |
+| [0152-maximum-product-subarray](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0152-maximum-product-subarray) |
 ## Linked List
 |  |
 | ------- |
@@ -95,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0148-sort-list) |
+## Array
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
