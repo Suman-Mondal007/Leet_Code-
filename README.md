@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0067-add-binary) |
 | [0097-interleaving-string](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0097-interleaving-string) |
 | [0165-compare-version-numbers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0165-compare-version-numbers) |
+| [3983-subsequence-after-one-replacement](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0165-compare-version-numbers) |
+| [3983-subsequence-after-one-replacement](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
