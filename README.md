@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0097-interleaving-string) |
 | [0165-compare-version-numbers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0171-excel-sheet-column-number) |
 | [3983-subsequence-after-one-replacement](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0171-excel-sheet-column-number) |
 | [0371-sum-of-two-integers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0371-sum-of-two-integers) |
 ## Bit Manipulation
 |  |
