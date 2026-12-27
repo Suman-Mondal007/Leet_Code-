@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0682-baseball-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Two Pointers
 |  |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0152-maximum-product-subarray) |
 | [0228-summary-ranges](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0228-summary-ranges) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0682-baseball-game](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0682-baseball-game) |
 ## Greedy
 |  |
 | ------- |
@@ -129,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
