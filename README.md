@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0171-excel-sheet-column-number) |
+| [0389-find-the-difference](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [3983-subsequence-after-one-replacement](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0389-find-the-difference](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Divide and Conquer
 |  |
@@ -107,11 +109,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0067-add-binary) |
 | [0371-sum-of-two-integers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0371-sum-of-two-integers) |
+| [0389-find-the-difference](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sorting
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0148-sort-list) |
+| [0389-find-the-difference](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0389-find-the-difference) |
 ## Array
 |  |
 | ------- |
