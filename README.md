@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0171-excel-sheet-column-number) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [3983-subsequence-after-one-replacement](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -100,11 +101,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0171-excel-sheet-column-number) |
 | [0371-sum-of-two-integers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0371-sum-of-two-integers) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0067-add-binary) |
 | [0371-sum-of-two-integers](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0371-sum-of-two-integers) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Suman-Mondal007/Leet_Code-/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sorting
 |  |
 | ------- |
